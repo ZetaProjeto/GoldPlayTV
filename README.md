@@ -41,3 +41,6 @@ Atualize todos os arquivos, inclusive public/sounds. Preserve variáveis e faça
 - 19 IDs de temas preservados, com paletas revistas (incluindo seis claras). Black Iron, Red Strength, Pink Power e Electric Orange usam a imagem fitness já existente com sobreposição e desfoque no menu. Não são quatro fotografias diferentes.
 - Atualize todos os arquivos no GitHub após backup do Neon. Preserve variáveis. O aviso de atualização continua disponível.
 - Sintaxe JS verificada e quatro verificações automatizadas do cálculo de datas passaram. A validação visual completa no Chromium foi bloqueada pelo ambiente; não foi testado no Render nem no PostgreSQL real.
+
+## 1.6 — Temas uniformes
+Mantém os 19 identificadores de tema e as funcionalidades da 1.5. Remove imagens de fundo, unifica cores do painel e preserva cores semânticas de situação e despesas. Atualize o código completo mantendo as variáveis e o banco atuais. Recarregue com Ctrl+F5 após o deploy.
