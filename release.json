@@ -1,0 +1,10 @@
+{
+  "version": "1.5.0",
+  "title": "GYMCORE 1.5 — Temas e vencimentos",
+  "changes": [
+    "Vencimento calculado ao selecionar a data inicial ou alterar o plano.",
+    "Temas claros com contraste revisado e novas paletas distintas.",
+    "Quatro temas fitness com imagem de fundo e menu desfocado.",
+    "Funções da versão 1.4 preservadas."
+  ]
+}
