@@ -4,43 +4,12 @@
   <meta charset="UTF-8">
   <title>GOLDPLAY TV</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="theme.css"><script src="site-config.js"></script>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="premium.css"><script src="site-config.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body>
+<body class="gp-public">
 
-<header class="hero">
-  <a href="admin.html" style="display:inline-block;padding:12px 20px;background:#1769e8;color:white;border-radius:10px;text-decoration:none;margin-bottom:20px">Painel administrativo • Demonstração</a>
-
-  <h1>🎬 GOLDPLAY TV</h1>
-
-  <p>Filmes, séries, esportes e canais ao vivo em um só lugar</p>
-
-  <p class="social-title">
-    Siga nossas novidades e atualizações
-  </p>
-
-
-  <div class="social-buttons">
-
-    <a href="https://www.instagram.com/cortesgoldplay" 
-       target="_blank" 
-       class="social instagram">
-       <i class="fa-brands fa-instagram"></i>
-       Instagram
-    </a>
-
-
-    <a href="https://www.tiktok.com/@goldplaycortes" 
-       target="_blank" 
-       class="social instagram">
-       <i class="fa-brands fa-tiktok"></i>
-       TikTok
-    </a>
-
-  </div>
-
-</header>
+<header class="hero"><div class="gp-top"><a class="gp-brand" href="index.html"><span>▷</span> GOLDPLAY <b>TV</b></a><div class="gp-social"><a href="https://www.instagram.com/cortesgoldplay" target="_blank" rel="noopener" class="gp-instagram"><i class="fa-brands fa-instagram"></i> Instagram</a><a href="#" class="gp-whats" onclick="whats('Olá! Quero informações sobre os planos.');return false"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div></div><div class="gp-hero-main"><div><div class="gp-eyebrow">GOLDPLAY TV • ENTRETENIMENTO DIGITAL</div><h1>Seu entretenimento<br>completo em um <em>só lugar!</em></h1><p>Filmes, séries, canais ao vivo, esportes e muito mais.</p><a class="gp-cta" href="#planos">Escolha seu plano →</a></div><div class="gp-art" aria-hidden="true"><div class="gp-orbit"></div><div class="gp-play">▷</div><span>GOLDPLAY TV</span></div></div><div class="gp-benefits"><span>▣ Filmes</span><span>▷ Séries</span><span>▤ Canais ao vivo</span><span>⚽ Esportes</span><span>◇ Qualidade de imagem</span></div></header>
 
 
 <section class="coupon-section">
@@ -62,8 +31,8 @@
   </div>
 </section>
 
-<section class="plans">
-  <h2>PLANO GOLD (1 Tela)</h2>
+<section class="plans" id="planos">
+  <h2>♛ PLANO GOLD <small>1 tela</small></h2>
   <div class="cards">
 
     <div class="card">
@@ -112,7 +81,7 @@
 </section>
 
 <section class="plans">
-  <h2>PLANO DIAMOND (2 Telas)</h2>
+  <h2>◇ PLANO DIAMOND <small>2 telas</small></h2>
 
   <div class="cards">
 
@@ -282,7 +251,7 @@
     </div>
   </section>
 
-</footer>
+<div class="gp-bottom"><a class="gp-instagram" href="https://www.instagram.com/cortesgoldplay" target="_blank" rel="noopener">Instagram</a><a class="gp-whats" href="#" onclick="whats('Olá! Quero informações sobre os planos.');return false">WhatsApp</a></div></footer>
 
 <a class="whatsapp-float" href="#" onclick="whats('Olá! Quero mais informações sobre os planos IPTV')" aria-label="Falar no WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 
@@ -465,7 +434,7 @@ function whats(texto) {
 
 // Cria o identificador local do navegador ao carregar a página.
 obterIdDispositivo();
-const instagram=document.querySelector('a[href*="instagram.com"]');if(instagram)instagram.href=settings.instagram;
+document.querySelectorAll('a[href*="instagram.com"]').forEach(a=>a.href=settings.instagram);
 if(settings.banner||settings.blackFriday){let banner=document.createElement('div');banner.className='gp-banner';banner.textContent=(settings.blackFriday?'BLACK FRIDAY • ':'')+settings.banner;document.querySelector('.hero').after(banner)}
 atualizarCards();
 for(const id of ['couponInput'])document.getElementById(id).addEventListener('keydown',()=>queueMicrotask(atualizarCards));

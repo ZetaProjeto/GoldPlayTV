@@ -1,8 +1,9 @@
-GOLDPLAY TV — Admin Demo 2.0
-Execute em um servidor local: python -m http.server 8000
-Abra http://localhost:8000/admin.html e selecione Editor do site.
-Salve preços, promoções, cupons, Instagram e tema; veja site e checkout na prévia.
-Os dados da versão 1 permanecem no mesmo origin (goldplay-demo-v1).
-Configurações do site: goldplay-site-v2. São locais, não são publicadas para outros visitantes.
-Somente dados fictícios; sem autenticação, banco online ou validação de pagamentos.
-Temas inspirados no Agendê, não são cópias exatas de seus arquivos.
+GOLDPLAY TV — Cinema Premium 3.0 (demonstração)
+Extraia todos os arquivos. Na pasta, execute python -m http.server 8000.
+Site: http://localhost:8000/index.html
+Admin: http://localhost:8000/admin.html
+Editor do site: selecione Cinema Premium para usar o novo tema (se o navegador tiver uma escolha anterior, ela será preservada).
+As três páginas compartilham a configuração local. Os sete temas anteriores continuam disponíveis.
+Dados e configurações são locais, sem autenticação, banco online ou validação de pagamentos.
+Use apenas dados fictícios; não faça pagamentos reais. O login em plataformas externas é manual.
+O design é uma implementação HTML/CSS inspirada nas imagens, não uma reprodução pixel a pixel.
