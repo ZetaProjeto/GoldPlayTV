@@ -1,4 +1,4 @@
-GOLDPLAY TV — Cinema Premium 3.0 (demonstração)
+GOLDPLAY TV — Cinema Premium 3.1 (demonstração)
 Extraia todos os arquivos. Na pasta, execute python -m http.server 8000.
 Site: http://localhost:8000/index.html
 Admin: http://localhost:8000/admin.html
@@ -7,3 +7,8 @@ As três páginas compartilham a configuração local. Os sete temas anteriores 
 Dados e configurações são locais, sem autenticação, banco online ou validação de pagamentos.
 Use apenas dados fictícios; não faça pagamentos reais. O login em plataformas externas é manual.
 O design é uma implementação HTML/CSS inspirada nas imagens, não uma reprodução pixel a pixel.
+
+Acesso administrativo publicado: https://zetaprojeto.github.io/GoldPlayTV/admin.html
+A página pública mantém os contatos no topo e os botões de contratação dos planos; foram removidos os contatos do rodapé e o WhatsApp flutuante. O endereço direto do admin não é uma proteção de acesso.
+
+Versão 3.2 — novo visual administrativo Neon Control independente do tema público. Dados locais preservados.
