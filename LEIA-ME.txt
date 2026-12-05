@@ -12,3 +12,5 @@ Acesso administrativo publicado: https://zetaprojeto.github.io/GoldPlayTV/admin.
 A página pública mantém os contatos no topo e os botões de contratação dos planos; foram removidos os contatos do rodapé e o WhatsApp flutuante. O endereço direto do admin não é uma proteção de acesso.
 
 Versão 3.2 — novo visual administrativo Neon Control independente do tema público. Dados locais preservados.
+
+3.3 — Revisão de cores: o tema selecionado agora é compartilhado pelo painel, site e checkout. Cores de status e marcas (WhatsApp, Instagram) permanecem reconhecíveis. Configurações e registros locais anteriores preservados. Atualize todos os arquivos, inclusive theme-complete.css. Recarregue com Ctrl+F5. A validação de sintaxe e dos oito conjuntos de tokens foi executada; o teste visual automatizado não pôde ser concluído devido ao bloqueio de navegação do ambiente.
