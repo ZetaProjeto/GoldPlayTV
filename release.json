@@ -1,9 +1,0 @@
-{
-  "version": "1.6.0",
-  "title": "GYMCORE 1.6 — Temas uniformes",
-  "changes": [
-    "Removidas as fotografias dos fundos e das prévias dos temas.",
-    "Paletas aplicadas aos cartões, menus, botões, formulários e gráficos.",
-    "Contraste e cores de alerta revisados; funções anteriores preservadas."
-  ]
-}
