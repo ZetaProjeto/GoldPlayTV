@@ -1,0 +1,8 @@
+GOLDPLAY TV — Admin Demo 2.0
+Execute em um servidor local: python -m http.server 8000
+Abra http://localhost:8000/admin.html e selecione Editor do site.
+Salve preços, promoções, cupons, Instagram e tema; veja site e checkout na prévia.
+Os dados da versão 1 permanecem no mesmo origin (goldplay-demo-v1).
+Configurações do site: goldplay-site-v2. São locais, não são publicadas para outros visitantes.
+Somente dados fictícios; sem autenticação, banco online ou validação de pagamentos.
+Temas inspirados no Agendê, não são cópias exatas de seus arquivos.
